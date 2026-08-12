@@ -1,0 +1,3 @@
+id_alerta,cliente_id,id_transacao,data_alerta,status,resolucao
+AL001,C001,TX000,2026-07-15,resolvido,confirmado_pelo_cliente
+AL002,C002,TX999,2026-07-20,resolvido,contestado_bloqueio_realizado

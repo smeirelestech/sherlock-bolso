@@ -1,0 +1,23 @@
+{
+  "C001": {
+    "nome": "Cliente 001",
+    "ticket_medio": 95.30,
+    "categorias_habituais": ["alimentacao", "transporte", "supermercado"],
+    "horario_habitual": "08h-20h",
+    "observacao": "Raramente compra eletrônicos ou faz compras após as 22h"
+  },
+  "C002": {
+    "nome": "Cliente 002",
+    "ticket_medio": 210.00,
+    "categorias_habituais": ["supermercado", "farmacia", "contas"],
+    "horario_habitual": "07h-22h",
+    "observacao": "Nunca fez transferências acima de R$ 1.000 para destinatários novos"
+  },
+  "C003": {
+    "nome": "Cliente 003",
+    "ticket_medio": 150.00,
+    "categorias_habituais": ["alimentacao", "lazer"],
+    "horario_habitual": "10h-23h",
+    "observacao": "Categoria viagem é pouco frequente no histórico"
+  }
+}

@@ -1,0 +1,6 @@
+id_transacao,cliente_id,data_hora,valor,categoria,score_anomalia,shap_top_features
+TX001,C001,2026-08-10 23:47:00,850.00,eletronicos,0.87,"horario_incomum(+0.42);valor_acima_media(+0.31);categoria_rara_cliente(+0.14)"
+TX002,C001,2026-08-09 14:20:00,45.50,alimentacao,0.05,"dentro_padrao_habitual(-0.10)"
+TX003,C002,2026-08-10 03:15:00,3200.00,transferencia,0.93,"horario_incomum(+0.38);valor_muito_acima_media(+0.40);destinatario_novo(+0.15)"
+TX004,C002,2026-08-08 10:05:00,120.00,supermercado,0.03,"dentro_padrao_habitual(-0.08)"
+TX005,C003,2026-08-10 19:30:00,600.00,viagem,0.61,"categoria_rara_cliente(+0.35);valor_acima_media(+0.26)"

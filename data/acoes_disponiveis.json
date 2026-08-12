@@ -1,0 +1,8 @@
+{
+  "acoes": [
+    {"id": "confirmar", "descricao": "Confirmar que a transação foi feita pelo próprio cliente"},
+    {"id": "contestar", "descricao": "Contestar a transação e iniciar processo de bloqueio/estorno"},
+    {"id": "bloquear_cartao", "descricao": "Bloquear o cartão preventivamente"},
+    {"id": "falar_humano", "descricao": "Transferir a conversa para um atendente humano"}
+  ]
+}
